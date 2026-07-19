@@ -1,0 +1,13 @@
+venv/
+.venv/
+
+# enviroment variables
+.env
+
+# pythhon-generated files
+__pycashe__/
+*.pyc
+
+# Operating-system files
+.DS_Store
+Thumbs.db
