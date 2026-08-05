@@ -47,4 +47,5 @@ def process_pdf(file_path,file_name):
                     'chunk_number': i
                 }
             })
+    
     return all_chunks
